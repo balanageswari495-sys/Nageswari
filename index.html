@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h2 class="logo">MyPortfolio</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="section">
+    <h1>Hello, I'm <span>Nayudu Bala Nageswari</span></h1>
+    <p>Web Developer | Designer | Programmer</p>
+    <button onclick="scrollToSection('contact')"></button>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I am a passionate developer skilled in HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>Digital Phenotyping'</h3>
+        <p>An intelligent digital phenotyping system that uses smartphone data and machine learning to detect early relapse risks and provide timely, personalized support for mental health recovery.
+</p>
+      </div>
+      <div class="project-card">
+        <h3>The Smart Streetlight System Based on Movement Detection</h3>
+        <p>A smart streetlight system that uses movement detection to optimize energy consumption and improve safety in urban environments.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+<!-- Contact -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  <!-- Social Links -->
+  <div class="social-links">
+    <p>Connect with me:</p>
+    <a href="https://github.com/balanageswari495-sys" target="_blank">GitHub</a> |
+    <a href="https://shorturl.at/X1N6x" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Nayudu Bala Nageswari</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
